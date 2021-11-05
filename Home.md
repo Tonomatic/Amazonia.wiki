@@ -2,6 +2,6 @@
 
 ## [User Stories](https://github.com/Tonomatic/Amazonia/wiki/User-Stories)
 ## [MVP Feature List](https://github.com/Tonomatic/Amazonia/wiki/MVP-Feature-List)
-## [BackEnd Routes](https://github.com/Skulllady/closeTable/wiki/BackEnd-Routes)
+## [BackEnd Routes](https://github.com/Tonomatic/Amazonia/wiki/BackEnd-Routes)
 ## [Database Schema](https://github.com/Tonomatic/Amazonia/wiki/Database-Schema)
 ## [FrontEnd Routes](https://github.com/Skulllady/closeTable/wiki/FrontEnd-Routes)
