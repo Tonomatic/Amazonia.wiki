@@ -18,7 +18,6 @@
  - GET `/api/products/:id/ratings` ⇒  allows user to view average rating on a product
  - POST `/api/products/:id/ratings`  ⇒  allows user to create a rating won a product
  - PUT `/api/products/:id/ratings/:id`  ⇒ allows the user to update their rating 
- - DELETE `/api/products/:id/ratings/:id`  ⇒ allows the user to delete their rating 
 
 ## Cart
  - GET `/api/cart/:id` => allows user to view all products in their cart
